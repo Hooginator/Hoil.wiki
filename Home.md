@@ -4,8 +4,12 @@ Currently working towards a basic working combat system that we will extend to a
 
 Some Larger ToDos:
 * Create Hexagonal grid for battles (maybe map too?)
-* Get movement controls for the battle screen, pick somewhere, check MP, move, return to battle menu
+* [In Progress] Get movement controls for the battle screen, pick somewhere, check MP, move, return to battle menu
 * Create Combat Animations (Attacks, spells, damage ticks)
-* Create World Map graphics (Town, more enemies)
+* [In Progress] World Map : 
+ - [Done] Simple Unity Models for Bases and Enemies (Armies) 
+ - [Done] Level Indicators and Simple Management System
+ - Create multiple sizes of enemies
 * Start Menu
-* Enemies on map spawn at level and away from player
+* [Partial] Enemies on map spawn at level and away from player
+* 
